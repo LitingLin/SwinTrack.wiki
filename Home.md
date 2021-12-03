@@ -1,6 +1,6 @@
 # SwinTrack Wiki
 
-![banner](./images/banner.svg)
+![banner](./images/banner.png)
 
 ## Model & Results
 
