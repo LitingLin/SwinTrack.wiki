@@ -1,6 +1,7 @@
 # SwinTrack Wiki
 
 ![banner](./images/banner.svg)
+![performance vs efficiency](./images/perf_efficiency_plot.svg)
 
 ## Model & Results
 
